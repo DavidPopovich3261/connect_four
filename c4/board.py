@@ -1,10 +1,25 @@
 
 
 def create_board(cols: int = 7, rows: int = 6) -> list[list[str]]:
-    pass
+    matrix=[]
+    for i in range(rows):
+        matrix.append([])
+        for j in range(cols):
+            matrix[i].append('*')
+    return matrix
+
 
 def column_is_full(board: list[list[str]], col: int) -> bool:
     pass
+
+
+
+
+
+
+
+
+
 
 def drop_disc(board: list[list[str]], col: int, mark: str) -> tuple[int,int] | None:
     pass
